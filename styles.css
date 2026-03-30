@@ -1,0 +1,67 @@
+/* pandoc-styles.css */
+/* Force alignment styles to have higher specificity */
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+p {
+    text-align: left;
+}
+
+p[style*="center"],
+p.center,
+div.center p,
+.align-center,
+[align="center"] {
+    text-align: center !important;
+}
+
+p[style*="right"],
+p.right,
+div.right p,
+.align-right,
+[align="right"] {
+    text-align: right !important;
+}
+
+p[style*="justify"],
+p.justify,
+div.justify p,
+.align-justify,
+[align="justify"] {
+    text-align: justify !important;
+}
+
+/* Headings alignment */
+h1, h2, h3, h4, h5, h6 {
+    text-align: left;
+}
+
+h1[style*="center"], h2[style*="center"], h3[style*="center"],
+h4[style*="center"], h5[style*="center"], h6[style*="center"],
+h1.center, h2.center, h3.center, h4.center, h5.center, h6.center {
+    text-align: center !important;
+}
+
+/* Table alignment */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 8px;
+    text-align: left;
+}
+
+td[align="center"], th[align="center"],
+td.center, th.center {
+    text-align: center !important;
+}
+
+td[align="right"], th[align="right"],
+td.right, th.right {
+    text-align: right !important;
+}

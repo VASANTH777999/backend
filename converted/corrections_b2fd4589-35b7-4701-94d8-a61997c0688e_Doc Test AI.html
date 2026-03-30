@@ -1,0 +1,259 @@
+
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>Doc Test AI.docx - Corrections</title>
+                    <style>                    
+                        .document-container {
+                            margin: 20px;
+                            background: white;
+                            padding: 20px;
+                            border-radius: 5px;
+                            min-height: 11in;
+                            position: relative;
+                            overflow: hidden;
+                        }
+                        
+                        .document-container::before {
+                            content: '';
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            right: 0;
+                            height: 5px;
+                        }
+                        
+                        .document-header {
+                            padding-bottom: 20pt;
+                            margin-bottom: 25pt;
+                            text-align: center;
+                            margin: -1in -1in 25pt -1in;
+                            padding: 30pt 1in 20pt 1in;
+                            color: white;
+                        }
+                        
+                        .document-title {
+                            font-size: 22pt;
+                            font-weight: bold;
+                            margin-bottom: 10pt;
+                            color: #000000;
+                        }
+                        
+                        .document-info {
+                            font-size: 14pt;
+                            line-height: 1.4;
+                            opacity: 0.9;
+                        }
+                        
+                        /* Enhanced colorful highlights with background colors */
+                        span[style*="background-color: rgb(0, 255, 0)"],
+                        span[style*="background-color: #00ff00"],
+                        .inserted {
+                            color: #1a5f0a !important; /* Darker green text for better contrast */
+                            background-color: #c8e6c9 !important; /* Light green background */
+                            padding: 4px 8px;
+                            border-radius: 6px;
+                            font-weight: bold;
+                            border: 2px solid #4caf50;
+                            position: relative;
+                            animation: highlight-new 0.5s ease-in-out;
+                            font-size: 1.05em;
+                            box-shadow: 0 2px 4px rgba(76, 175, 80, 0.3); /* Subtle green shadow */
+                        }
+                        
+                        span[style*="background-color: rgb(255, 192, 203)"],
+                        span[style*="background-color: #ffc0cb"],
+                        .deleted {
+                            color: #8b0000 !important; /* Dark red text */
+                            background-color: #ffcdd2 !important; /* Light red background */
+                            padding: 4px 8px;
+                            border-radius: 6px;
+                            text-decoration: line-through;
+                            text-decoration-color: #d32f2f; /* Red strikethrough line */
+                            border: 2px solid #f44336;
+                            position: relative;
+                            animation: highlight-old 0.5s ease-in-out;
+                            font-size: 1.05em;
+                            box-shadow: 0 2px 4px rgba(244, 67, 54, 0.3); /* Subtle red shadow */
+                        }
+                        
+                        @keyframes highlight-new {
+                            0% { 
+                                background-color: #ffff99 !important; 
+                                transform: scale(1.05); 
+                            }
+                            100% { 
+                                background-color: #c8e6c9 !important; 
+                                transform: scale(1); 
+                            }
+                        }
+                        
+                        @keyframes highlight-old {
+                            0% { 
+                                background-color: #ff9999 !important; 
+                                transform: scale(1.05); 
+                            }
+                            100% { 
+                                background-color: #ffcdd2 !important; 
+                                transform: scale(1); 
+                            }
+                        }
+                        
+                        /* Images responsive sizing */
+                        img {
+                            max-width: 100%;
+                            height: auto;
+                            display: block;
+                            margin: 15pt auto;
+                            border-radius: 8px;
+                        }
+                        
+                        /* Enhanced table styling */
+                        table {
+                            border-collapse: collapse;
+                            width: 100%;
+                            margin: 15pt 0;
+                            border-radius: 8px;
+                            overflow: hidden;
+                            font-size: 14pt !important;
+                        }
+                        
+                        td, th {
+                            border: 1px solid #e0e0e0;
+                            padding: 12pt;
+                            text-align: left;
+                            vertical-align: top;
+                            transition: background-color 0.3s ease;
+                        }
+                        
+                        th {
+                            color: black;
+                            font-weight: bold;
+                            font-size: 14pt !important;
+                        }
+                        
+                        tr:nth-child(even) {
+                            background-color: #f8f9fa;
+                        }
+                        
+                        /* Enhanced paragraph styling */
+                        p {
+                            margin: 0 0 15pt 0;
+                            line-height: 1.4;
+                            transition: all 0.3s ease;
+                        }
+
+                        /* Headings styling with larger sizes */
+                        h1, h2, h3, h4, h5, h6 {
+                            color: #333;
+                            margin-top: 25pt;
+                            margin-bottom: 15pt;
+                            position: relative;
+                            line-height: 1.3;
+                        }
+                        
+                        h1 {
+                            font-size: 16pt;
+                            color: #000;
+                            padding-bottom: 4pt;
+                        }
+                        
+                        h2 {
+                            font-size: 16pt;
+                            color: #000;
+                            padding-left: 12pt;
+                        }
+                        
+                        h3 {
+                            font-size: 16pt;
+                        }
+                        
+                        h4 {
+                            font-size: 16pt;
+                        }
+
+                        s {
+                            background-color: #FFCDD2;
+                            margin-right: 10px;
+                        }
+                        
+                        /* Print styles */
+                        @media print {                        
+                            .document-container {
+                                box-shadow: none;
+                                border-radius: 0;
+                                padding: 0.5in;
+                            }
+                            
+                            .document-header {
+                                background: none;
+                                color: black;
+                            }
+                            
+                            .inserted, .deleted {
+                                box-shadow: none;
+                                animation: none;
+                            }
+                            
+                            /* Ensure backgrounds print in high contrast */
+                            .inserted {
+                                background-color: #e8f5e8 !important;
+                                -webkit-print-color-adjust: exact;
+                                color-adjust: exact;
+                            }
+                            
+                            .deleted {
+                                background-color: #ffeaea !important;
+                                -webkit-print-color-adjust: exact;
+                                color-adjust: exact;
+                            }
+                        }
+                        
+                        /* Responsive font sizing for mobile */
+                        @media screen and (max-width: 768px) {
+                            .document-title {
+                                font-size: 24pt;
+                            }
+                            
+                            .document-info {
+                                font-size: 14pt;
+                            }
+                            
+                            h1 {
+                                font-size: 16pt;
+                            }
+                            
+                            h2 {
+                                font-size: 16pt;
+                            }
+                            
+                            /* Adjust padding for mobile */
+                            .inserted, .deleted {
+                                padding: 3px 6px;
+                            }
+                        }
+                        
+                        /* Scrollbar styling */
+                        ::-webkit-scrollbar {
+                            width: 12px;
+                        }
+                        
+                        ::-webkit-scrollbar-track {
+                            background: #f1f1f1;
+                            border-radius: 6px;
+                        }
+                        
+                        ::-webkit-scrollbar-thumb {
+                            border-radius: 6px;
+                        }
+                    </style>
+                </head>
+                <body>
+                    <div class="document">                    
+                        <p>This document is been prepared for too demonstrate the companys</p><p>achievements in the last quarter of 2025. We has made significant</p><p>progress in various area's including sales, marketing, and product</p><p>developement. The team have work very hardly to achieve this mile</p><p>stones.</p><p>Their are several key points that needs to be address in this report.</p><p>First off, our sales team done a great job at increasing revenue by 45</p><p>percent. Secondly the marketing departement launched three new</p><p>campaigns that was very succesful. Third, our product team develop</p><p>five new features for the app.</p><p>The sales departmant has exceeded there targets by alot. They was</p><p>able too close 150 deals in Q4 which is more better then Q3. The team</p><p>literally died when they seen the numbers - it was amazing!</p><p>Quarter Target Achived</p><p>Q1 50 deals 45 deals</p><p>Q2 60 deals 58 deal</p><p>Q3 80 deals 95 deals</p><p>Q4 100 deal 150 deals</p><p>Table 1: Sales Performance Data for 2025</p><p>Between you and I, the sales manager dont really understand why</p><p>the numbers went up so high. Irregardless of the reasons, we are</p><p>very unique in our approach to customer engagement.</p><p>Company Anual Report and</p><p>Product Lunch Overview</p><p>introdution</p><p>Sales Performence</p><p>The marketing team have been working on multiple campaigns</p><p>simultaneous. Each campaign was targeted too different customer</p><p>segments but they was all designed for to increase brand awareness.</p><p>One of the most unique campaigns was the "Buy More Save Less"</p><p>promotion which confuse alot of customers. Despite of this, the</p><p>campaign generated significant traffic to our website. The team</p><p>literally spend thousands of dollars on advertisements.</p><p>Here is what some customer's said:</p><p>"I have went to your store last week and the staffs was very helpful</p><p>they was able too help me finding what I need." - John Smith</p><p>"Your product is more better then the competitors I have try it and its</p><p>amazing!" - Sarah Johnson</p><p>"Me and my friend has been using your service for over 2 years now</p><p>and we doesn't have any complains." - Mike Williams</p><p>The product team has released five new feature's in Q4:</p><p>1. Dark mode functionality (that everyone have been asking)</p><p>2. Advanced search filters with AI powered capabilities</p><p>3. Real-time collaboration tool's</p><p>4. Mobile app optimization for Android and IOS devices</p><p>5. Integration with third-party service's</p><p>Marketing Insights and Customer Feed back</p><p>• Social media campaign that was launch in January</p><p>• Email marketing campain which has over 10000 subscribers</p><p>• Content marketing strategy focusing on blog's and video's</p><p>• Influencer partnership's that didn't went as planned</p><p>Customer Testimonials</p><p>Product Development and Technical</p><p>Aspect's</p><p>New Features Releases</p><p>The development team literally work 24/7 on this features. They was</p><p>facing many challenges including bugs, performance issue's, and user</p><p>feed back that was sometimes contradicting.</p><p>Our system is build on a modern tech stack that includes Node.js,</p><p>React, and MongoDB. The backend API's is designed to handle over 1</p><p>million request's per day. We has implemented caching mechanism's</p><p>to improve performance.</p><p>However, their was some semantic errors in the code that cause the</p><p>system to crash occasionaly. For example:</p><p>Using string values where integer's was expected</p><p>Calling function's with wrong number of parameter's</p><p>Trying to access array element's that doesn't exists</p><p>Dividing numbers by zero in calculation's</p><p>The team have fix most of this issues but some still remains. Between</p><p>you and I, we should of tested more thoroughly before the launch.</p><p>The company's financial performance has been outstanding</p><p>irregardless of market condition's. We have generate $5 million in</p><p>revenue which is more then expected. The profit margins has</p><p>increased by 30 percent compared too last year.</p><p>Category Budget Actual Spending</p><p>Marketing $500000 $650000</p><p>Product Development $1000000 $950000</p><p>Operations $300000 $280000</p><p>Human Resource's $200000 $220000</p><p>Table 2: Budget vs Actual Spending</p><p>The CFO and myself has review the numbers multiple times. We</p><p>doesn't see any major issue's except for the marketing over spend.</p><p>Technical Architecture</p><p>Financial Overview and Budget Allocations</p><p>The marketing team literally burn through the budget in three</p><p>months.</p><p>We has hired 25 new employee's in Q4. The recruitment team done</p><p>an excellent job at finding qualified candidate's. Each new hire have</p><p>unique skill's that compliment the existing team.</p><p>The onboarding process was went smoothly for most new hire's.</p><p>However, their was few challenges:</p><p>We conduct a survey to gauge employee satisfaction. The results was</p><p>surprising - 85 percent of employee's said they was happy with there</p><p>job. Less then 10 percent express dissatisfaction.</p><p>The most unique finding was that employee's want more flexible</p><p>work arrangements. Between you and I, management don't really</p><p>understand why this is so important to people.</p><p>Despite our success, we has faced several challenge's throughout the</p><p>quarter:</p><p>1. Supply chain disruptions that effect product delivery</p><p>2. Increased competition from new market entrant's</p><p>3. Technical difficulties with the new software update</p><p>4. Communication gap's between different department's</p><p>5. Budget constraint's in certain area's</p><p>Human Resources Update's</p><p>Team Growth</p><p>• Some employee's didn't received there equipment on time</p><p>• The training material's was outdated and need updating</p><p>• Several new hire's was confused about company policy's</p><p>• The HR system have some bug's that prevent proper data entry</p><p>Employee Satisfaction</p><p>Challenges and Obstacle's Face</p><p>The team literally work day and night to overcome this challenges.</p><p>Some problem's was resolve quickly while other's take more time.</p><p>The most difficult challenge was the software bug that crash the</p><p>entire system for 3 hours.</p><p>Looking forward too 2026, we has several ambitious goal's:</p><p>1. Expand into three new market's</p><p>2. Launch two more product line's</p><p>3. Increase the team size by 40 percent</p><p>4. Improve customer satisfaction score's</p><p>5. Achieve carbon neutral operation's</p><p>The executive team and myself has been working on the strategic</p><p>plan. We believe that this goal's is achievable irregardless of</p><p>economic condition's. Between you and I, some of this targets seems</p><p>very optimistic.</p><p>The marketing team have propose several new initiative's:</p><p>Increase social media presence on all platform's including</p><p>TikTok, Instagram, and LinkedIn</p><p>Create more engaging content that resonate with our target</p><p>audience</p><p>Partner with influencer's who align with our brand value's</p><p>Launch a podcast series about industry trend's and insight's</p><p>Attend major conference's and trade show's</p><p>We literally going to spend millions on this initiatives. The CMO don't</p><p>think its too much but the CFO have some concern's.</p><p>In conclusion, Q4 2025 has been an incredible quarter for the</p><p>company. We has achieve significant milestone's across all</p><p>department's. The team have work tremendously hard and there</p><p>efforts has paid off.</p><p>Future Plan's and Strategy</p><p>Marketing Strategy for 2026</p><p>Conclusion and Final Thought's</p><p>However, their still room for improvement. We need too address the</p><p>challenges we face and continue innovating. The competition is fierce</p><p>and we must stay ahead of the curve.</p><p>Looking forward, we is confident that 2026 will be even more better</p><p>then 2025. With the right strategy, dedicated team, and customer</p><p>focus, we can achieve our goal's and become the most unique</p><p>company in our industry.</p><p>I want too thank everyone for there hard work and dedication. This</p><p>success wouldn't be possible without each and every one of you. Let's</p><p>continue working together to achieve even greater height's!</p><p>The customer acquisition cost has decrease by 20 percent. This is due</p><p>too more efficient marketing campaign's and better targeting. We was</p><p>able to acquire customer's at lower cost's while maintaining quality.</p><p>The turnover rate in Q4 was 12 percent which is less then the</p><p>industry average. Most employee's who leave did so for personal</p><p>reason's rather then dissatisfaction with the company.</p><p>Our website traffic increase by 150 percent in Q4. The average</p><p>session duration was 5 minute's and the bounce rate decrease too 35</p><p>percent. This metrics shows that user's is more engaged with our</p><p>content.</p><p>Appendix A: Additional Data and Metric's</p><p>Customer Acquisition Cost's</p><p>Employee Turnover Rate</p><p>Website Traffic and Engagement</p><p>Product Usage Statistic's</p><p>• Daily active user's: 50000</p><p>• Monthly active user's: 200000</p><p>• Average session length: 25 minute's</p><p>• Feature adoption rate: 65 percent</p><p>• Customer retention rate: 80 percent</p><p>This numbers is very encouraging and shows that our product is</p><p>resonating with user's. The team literally couldn't believe this results</p><p>when they first saw them.</p><p>KPI - Key Performance Indicator's that measure success</p><p>ROI - Return On Investment which calculate profit's versus cost's</p><p>CAC - Customer Acquisition Cost's per new customer</p><p>LTV - Life Time Value of a customer over there entire relationship</p><p>with the company</p><p>NPS - Net Promoter Score which measure customer loyalty and</p><p>satisfaction</p><p>ARR - Annual Recurring Revenue from subscription base customer's</p><p>Each of this metric's is important for understanding business</p><p>performance. The executive team review this number's on a regular</p><p>basis to make inform decision's.</p><p>Note: This report was prepare by the strategy team in collaboration</p><p>with various department head's. All data present in this document is</p><p>base on actual performance metric's from Q4 2025. If you have any</p><p>question's or need clarification on any point, please dont hesitate too</p><p>reach out to the relevant department.</p><p>Appendix B: Glossary of Term's</p>
+                    </div>
+                </body>
+                </html>
+                

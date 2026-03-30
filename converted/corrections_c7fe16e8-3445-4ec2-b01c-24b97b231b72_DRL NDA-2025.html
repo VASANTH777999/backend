@@ -1,0 +1,259 @@
+
+                <!DOCTYPE html>
+                <html lang="en">
+                <head>
+                    <meta charset="UTF-8">
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                    <title>DRL NDA-2025.docx - Corrections</title>
+                    <style>                    
+                        .document-container {
+                            margin: 20px;
+                            background: white;
+                            padding: 20px;
+                            border-radius: 5px;
+                            min-height: 11in;
+                            position: relative;
+                            overflow: hidden;
+                        }
+                        
+                        .document-container::before {
+                            content: '';
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            right: 0;
+                            height: 5px;
+                        }
+                        
+                        .document-header {
+                            padding-bottom: 20pt;
+                            margin-bottom: 25pt;
+                            text-align: center;
+                            margin: -1in -1in 25pt -1in;
+                            padding: 30pt 1in 20pt 1in;
+                            color: white;
+                        }
+                        
+                        .document-title {
+                            font-size: 22pt;
+                            font-weight: bold;
+                            margin-bottom: 10pt;
+                            color: #000000;
+                        }
+                        
+                        .document-info {
+                            font-size: 14pt;
+                            line-height: 1.4;
+                            opacity: 0.9;
+                        }
+                        
+                        /* Enhanced colorful highlights with background colors */
+                        span[style*="background-color: rgb(0, 255, 0)"],
+                        span[style*="background-color: #00ff00"],
+                        .inserted {
+                            color: #1a5f0a !important; /* Darker green text for better contrast */
+                            background-color: #c8e6c9 !important; /* Light green background */
+                            padding: 4px 8px;
+                            border-radius: 6px;
+                            font-weight: bold;
+                            border: 2px solid #4caf50;
+                            position: relative;
+                            animation: highlight-new 0.5s ease-in-out;
+                            font-size: 1.05em;
+                            box-shadow: 0 2px 4px rgba(76, 175, 80, 0.3); /* Subtle green shadow */
+                        }
+                        
+                        span[style*="background-color: rgb(255, 192, 203)"],
+                        span[style*="background-color: #ffc0cb"],
+                        .deleted {
+                            color: #8b0000 !important; /* Dark red text */
+                            background-color: #ffcdd2 !important; /* Light red background */
+                            padding: 4px 8px;
+                            border-radius: 6px;
+                            text-decoration: line-through;
+                            text-decoration-color: #d32f2f; /* Red strikethrough line */
+                            border: 2px solid #f44336;
+                            position: relative;
+                            animation: highlight-old 0.5s ease-in-out;
+                            font-size: 1.05em;
+                            box-shadow: 0 2px 4px rgba(244, 67, 54, 0.3); /* Subtle red shadow */
+                        }
+                        
+                        @keyframes highlight-new {
+                            0% { 
+                                background-color: #ffff99 !important; 
+                                transform: scale(1.05); 
+                            }
+                            100% { 
+                                background-color: #c8e6c9 !important; 
+                                transform: scale(1); 
+                            }
+                        }
+                        
+                        @keyframes highlight-old {
+                            0% { 
+                                background-color: #ff9999 !important; 
+                                transform: scale(1.05); 
+                            }
+                            100% { 
+                                background-color: #ffcdd2 !important; 
+                                transform: scale(1); 
+                            }
+                        }
+                        
+                        /* Images responsive sizing */
+                        img {
+                            max-width: 100%;
+                            height: auto;
+                            display: block;
+                            margin: 15pt auto;
+                            border-radius: 8px;
+                        }
+                        
+                        /* Enhanced table styling */
+                        table {
+                            border-collapse: collapse;
+                            width: 100%;
+                            margin: 15pt 0;
+                            border-radius: 8px;
+                            overflow: hidden;
+                            font-size: 14pt !important;
+                        }
+                        
+                        td, th {
+                            border: 1px solid #e0e0e0;
+                            padding: 12pt;
+                            text-align: left;
+                            vertical-align: top;
+                            transition: background-color 0.3s ease;
+                        }
+                        
+                        th {
+                            color: black;
+                            font-weight: bold;
+                            font-size: 14pt !important;
+                        }
+                        
+                        tr:nth-child(even) {
+                            background-color: #f8f9fa;
+                        }
+                        
+                        /* Enhanced paragraph styling */
+                        p {
+                            margin: 0 0 15pt 0;
+                            line-height: 1.4;
+                            transition: all 0.3s ease;
+                        }
+
+                        /* Headings styling with larger sizes */
+                        h1, h2, h3, h4, h5, h6 {
+                            color: #333;
+                            margin-top: 25pt;
+                            margin-bottom: 15pt;
+                            position: relative;
+                            line-height: 1.3;
+                        }
+                        
+                        h1 {
+                            font-size: 16pt;
+                            color: #000;
+                            padding-bottom: 4pt;
+                        }
+                        
+                        h2 {
+                            font-size: 16pt;
+                            color: #000;
+                            padding-left: 12pt;
+                        }
+                        
+                        h3 {
+                            font-size: 16pt;
+                        }
+                        
+                        h4 {
+                            font-size: 16pt;
+                        }
+
+                        s {
+                            background-color: #FFCDD2;
+                            margin-right: 10px;
+                        }
+                        
+                        /* Print styles */
+                        @media print {                        
+                            .document-container {
+                                box-shadow: none;
+                                border-radius: 0;
+                                padding: 0.5in;
+                            }
+                            
+                            .document-header {
+                                background: none;
+                                color: black;
+                            }
+                            
+                            .inserted, .deleted {
+                                box-shadow: none;
+                                animation: none;
+                            }
+                            
+                            /* Ensure backgrounds print in high contrast */
+                            .inserted {
+                                background-color: #e8f5e8 !important;
+                                -webkit-print-color-adjust: exact;
+                                color-adjust: exact;
+                            }
+                            
+                            .deleted {
+                                background-color: #ffeaea !important;
+                                -webkit-print-color-adjust: exact;
+                                color-adjust: exact;
+                            }
+                        }
+                        
+                        /* Responsive font sizing for mobile */
+                        @media screen and (max-width: 768px) {
+                            .document-title {
+                                font-size: 24pt;
+                            }
+                            
+                            .document-info {
+                                font-size: 14pt;
+                            }
+                            
+                            h1 {
+                                font-size: 16pt;
+                            }
+                            
+                            h2 {
+                                font-size: 16pt;
+                            }
+                            
+                            /* Adjust padding for mobile */
+                            .inserted, .deleted {
+                                padding: 3px 6px;
+                            }
+                        }
+                        
+                        /* Scrollbar styling */
+                        ::-webkit-scrollbar {
+                            width: 12px;
+                        }
+                        
+                        ::-webkit-scrollbar-track {
+                            background: #f1f1f1;
+                            border-radius: 6px;
+                        }
+                        
+                        ::-webkit-scrollbar-thumb {
+                            border-radius: 6px;
+                        }
+                    </style>
+                </head>
+                <body>
+                    <div class="document">                    
+                        <p><img src="data:image/png;base64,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"/></p><h1 id="section-0">EMPLOYEE NON-DISCLOSURE/CONFIDENTIALITY AGREEMENT</h1><p>This agreement made on this_<strong>9th</strong>	day _____<strong>February</strong> 	of, 2026 at Hyderabad.</p><h1 id="section-1">BETWEEN</h1><p>Mr.                              Kotluri Vasanth Kumar	, S/o ,</p><p>         Kotluri Srinivas                                   age________20 		about	years,	R/o.</p><p>              H-no-12-10-406/36, Namalagundu, Secunderabad, Hyderabad</p><p>              Telangana, INDIA, 500061 	(hereinafter referred as 'Employee’ which expression shall, unless repugnant to the subject or context, mean and include his heirs, executors and administrators) of ONE PART.</p><p>AND</p><p>Dr. Reddy's Laboratories Limited, a Company incorporated under The Companies Act, 1956, having its registered office at 8-2-337, Road No.3, Banjara Hills, Hyderabad - 500 034 (hereinafter referred to as 'Employer’, which expression shall, unless repugnant to the subject or context, mean and include its successors-in- interest and assigns) of OTHER PART.</p><p>WHEREAS the Company is a leading Pharmaceutical Company in India and is engaged, inter alia, in the research and development, manufacture and marketing of pharmaceutical bulk drugs and formulations in India and various overseas countries.</p><table><tr><td><p>AND WHEREAS</p></td><td><p>the Employee</p></td><td><p>has been provided employment in the post</p></td></tr><tr><td><p>of     Intern	</p></td><td><p>in     Entry	</p></td><td><p>Grade in   	</p></td></tr></table><p>Department in its  ASPL(Active Pharmaceutical Services ltd)	Strategic Business Unit of the Employer and in consideration thereof, the Employer wishes him/her to maintain absolute confidentiality of all confidential information including trade secret/s, invention/s, etc, as more fully elucidated hereunder, relating to the business of the Company, including the maintenance and protection of its intellectual property in the invention/s made by its employees.</p><p>AND WHEREAS in the performance of his/her duties, as he/she does come to possess or have access to confidential information including trade secrets etc., connected with the operations of the Company, to safeguard the interests of the Company, he/she agrees to maintain absolute and strict confidentiality of all the confidential information and/or trade secret/s, invention/s etc. and to assign all rights, title and interests in the invention/s made by him/her as per the terms of this agreement mentioned hereinafter</p><h1 id="section-2">NOW, THEREFORE, THIS AGREEMENT WITNESSETH AS FOLLOWS;</h1><p>01. In this Agreement unless, expressly excluded or repugnant to the terms herein, the following expressions shall have the following meanings:</p><ol><li><strong>Confidential Information: </strong>The term Confidential Information used herein mentis all information and communications whether written, visual or oral or all other material relating to and/or obtained by Employee from the Company during continuance of his/her employment and all information, report, recommendations or advice given to the Company by the Employee in pursuance of his/her duties thereunder.</li></ol><p>Confidential Information includes but is not limited to the following type/s of information/s and other information of the similar nature whether or not reduced to writing:</p><p>Trade secrets, Inventions, drawings, file data, laboratory experimental data, diagrams, specifications, know-how, processes, formulas, models, flow charts, software, test results, information relating to customers. Confidential Information also include any information described above which the Company obtains from another party and which the Company is required to treat as Confidential Information whether or not owned or developed by the^ Company.</p><p>Confidential information shall also include all information disclosed-^ known to the Employee as a consequence of or through his/her employment with the Company, relating/about the Company's services or processes including its Clients' list, research and development, marketing techniques, pricing policies and financial information, etc.</p><p>However, no information shall constitute Confidential Information if it is generic or general knowledge in public domain.</p><ol><li><strong>Invention: </strong>The term Invention as used herein shall mean all patentable and non- patentable Inventions, discoveries and improvements, processes and know- how, copyrights new designs and the like discovered or created by the Employee in the course of his/her employment with the Company or discovered or created by the. Employee as a result whether directly or indirectly or anything or created by the employee in pursuance of his/her duties under his/her employment and/or</li></ol><p>based whether directly or indirectly or any other items of the Confidential Information and shall also include ideas, concepts, techniques whether or not patentable or protectable or whether or not reduced to practice.</p><ol><li>The Employee covenants and agrees as follows:</li><li>The Employee shall promptly disclose to his/her immediate superior/s, any such invention, discovery, improvement, process, design, formula or idea.</li><li>The Employee hereby agrees to irrevocably assign and transfer to the Employer all rights, title and interests in and to any such Inventions, including but not limited, to all related patents, copyrights and all applications thereof and filings with respect thereto without any remuneration for the same whatsoever.</li><li>Employee shall keep and maintain adequate and current written records in the form of Notes, Sketches, and Drawings such other forms, as may be specified by the Employer, of all Inventions made by the Employee or with respect to all projects undertaken by the Employee whether or not resulting into any Inventions. All such records and their copies, whether compiled or kept at home or at work, shall be available at all times to the Employer and shall remain the sole property of the Employer. The Employee shall have no lien whatsoever on them and he/she shall have no claim for compensation therefor. The Employee further covenants that the opinion of the Company in this regard shall be final and binding. During the contract of employment with the Company, the Employee agrees not to remove from the company premises any documents containing Confidential Information or any other records, manuals, books, forms, documents, memoranda, correspondence, reports, notes, data or copies thereof which are the exclusive property of the Company and/or which relate/s in any way to the business of the Company, except with the prior written permission of the Company.</li><li>The Employee shall maintain absolute secrecy of all or any of the information relating to technology systems, methods, processes, documents, information/data, formulae, drawings and agreements that he/she may come across during his/her employment with the Company. The Employee shall not disclose any such information or data that he/she would have come to know during his/her employment with the Company, to any outsider without prior written permission/approval by the Company.</li><li>If any application for any patent for any Invention is made by the Employee within six months of leaving the services of Employer, such an Invention shall be deemed to have been made or conceived by the Employee during the period of his/her employment with the Employer and Employee specifically agrees to assign all rights, title and interest in such Invention(s) to Employer as per terms of this Agreement. The Employee shall fully assist the Company in maintaining the confidentiality either before or after termination of employment for a period of 5 years. The confidentiality shall survive even after cessation of his/her employment for a period of 5 years. Further, such termination shall not relieve the Employee of any of his/her obligations under this Agreement. The expression "Cessation of employment" shall, be understood to mean any termination of the services of the employee brought out by</li></ol><p>(a) Operation of law; (b) voluntary resignation or voluntary retirement; (c) retirement;</p><p>(d) Termination by the Employer for whatever reason.</p><ol><li>The Employee shall assist the Employer at the Employer's expense either during or subsequent to his/her employment by the Employer, to obtain and enforce for the benefit of the Employer any patents, copyrights in any country including India for any and all inventions made by the Employee and shall execute all applications, assignments, instruments and papers and perform all such acts which the Employer may deem necessary or desirable to obtain any patents, copyrights in such Inventions and otherwise to protect the interests of the Employer therein.</li><li>The Employee hereby authorizes the Employer to provide a copy of this Agreement including any Exhibits hereto if any to any and all of his/her future employers and to notify such future Employers that the Employer intends to exercise its legal rights arising out of or in connection with this Agreement and/or any breach or any inducement of breach hereto.</li><li>The Employee has represented that he/she has no other agreements or commitments to any other persons or entity, which conflicts with his/her obligations to the Employer under this Agreement.</li><li>The Employee shall, on the termination of the Employment in any manner, promptly surrender to the Employer all records, notes, data, sketches, drawings, manuals, documents, records* data bases, programmers, blue prints, specifications, laboratory experimental data or results, books, blank forms, letters, memoranda, notebooks, reports, tables, calculations or copies thereof and all other physical forms of expression incorporating or containing any Confidential Information, which are the property of the Company or which relate in any way to</li></ol><p>the business products or practices, or techniques of the Company, and all other property, trade secrets and confidential information of the Company, including but not limited to, all documents which in whole or in part contain any trade or confidential information of the Company, which, in any of those cases are in his/her possession or control. The Employee shall not retain any copies thereof whatsoever and he/she shall have no lien/charge on them and the Company shall have the right to recover possession in accordance with law.</p><ol><li>Notwithstanding anything contained anywhere else, in the event of the Employee leaving the employment or his/her employment being terminated by the Employer or on expiry of the employment or on employment otherwise coming to an end, for a period of 5 years from the date of such an event, the Employee shall not, directly or indirectly, whether by himself or with others, engage, either personally or as an employee, associate, partner, manager, agent, advisor, consultant (or in any other capacity whatsoever) of any person, firm or body corporate who may be engaged in or proposing or wanting to engage in or cause to engage in the PROJECT/S INVENTION for which he was employed with the Employer.</li><li>The Employee shall not during or after the cessation of the Employment for a period of 5 years, use or disclose, directly or indirectly, other than in connection with his/her employment with the Company, any Confidential Information to any person not authorized by the Company to receive such Confidential Information. He/She undertake to use all reasonable and prudent care to safeguard and protect and prevent the unauthorized use and disclosure of Confidential Information. The obligations under this Clause shall however not apply to any Confidential Information that is now, or in the future, in the domain of public knowledge.</li><li>The Employee represents and warrants that the Inventions, whether or not patented or copyrighted and whether or not reduced to practice made by the Employee prior to his/her Employment by the Employer and are not subject to the provisions of this Agreement. Provided however, that any improvement whether or not patentable or copyrightable and whether or not reduced to practice, made to or on, or any derivative works made from any of such inventions after commencement of his/her Employment by the Employer are subject to the terms and conditions of the Agreement.</li><li>The Employee in the event of separation with the Employer for whatsoever reasons should not directly or indirectly, through alliance or partnership and/or proxy, make any attempt to solicit or offer employment to any of the employees of</li></ol><p>Employer recognizing the fact that such soliciting will break the teamwork causing loss of substantial revenues which otherwise would result in creation of the said proprietary rights to the Company.</p><ol><li>The Employee further covenants and agrees to the following:</li><li>He/She shall devote his/her time and efforts to his/her employment for the sole benefit of Employer and shall not take up any other work for remuneration (part time or otherwise) or work in any advisory capacity or be interested in any other trade or business directly or indirectly (except as shareholder, or debenture holder) during the term of his/her employment with the Employer without the permission in writing from the Employer.</li><li>He/She undertakes that for a period of 5 years from the date of cessation of his/her employment with the company, he/she shall not act in direct competition with the activities of the Company and shall not use the knowledge of inventions, discoveries, data, secrets, technical know-how, confidential information etc which, he/she made conceived or acquired or came to know during the period of his/her employment in direct competition with the activities of the Company.</li><li>During his/her employment by the Employer, the Employee may receive, develop, create or otherwise acquire certain Confidential Information, which shall be held confidential by the Employee and the Employee shall not directly or indirectly reveal, report, publish or disclose such Confidential Information to any person, firm' or any corporation nor shall the employee assist any other person to do so without the prior written consent of the employer. The Employee shall not, except with prior consent or directions from Employer in writing, publish any article or statement, deliver any lecture or broadcast or make any communication to the press relating to the Employer's product, formulae, process, methods and other matters relating to the business of the employer. Further, the Employee shall not use or assist any person to use such Confidential Information except for the benefit of the Employer.</li><li>However, the forgoing will not apply in a situation where the Employee is required to disclose any Confidential Information under any applicable law or legal process. In such a case, the Employee shall promptly notify the Employer prior to such disclosure so that the Employer may seek and obtain a protective order or other means of protecting the confidentiality of the Confidential Information. The Employee recognizes that all Confidential Information is important and unique and</li></ol><p>that it materially affects the Employer's goodwill and its successful conduct of business.</p><ol><li>In case of any breach by the Employee of any of the covenants of this Agreement, the Employer shall have the following rights and remedies each of which rights and remedies shall be independent of each other and severally enforceable and all of its rights and remedies shall be in addition to and not in lieu of any other right or remedy available to Employer under law or in equity.</li><li>To have restrictive covenants specifically enforced in a court of competent jurisdiction without having to prove the actual damage. It is acknowledged and agreed that such breach will cause irreparable injury and harm to the Employer and monetary damages will not provide an adequate remedy to the Employer.</li><li>The right and remedy to require the Employee to account for and pay to the Company all compensation, profits, monies or other benefits derived or received by him/her or any associated party deriving such benefit as a result of any such breach or restrictive covenants.</li><li>The Employee shall indemnify the Employer against any other loss, damages, (including that of consequential damage) cost and expenses which may be incurred by it and which result from or arise out of any such breach or threatened breach of restrictive covenants.</li><li>In addition to the above, the Employee agrees further that the covenants made herein above and the employment agreement/appointment letter are reasonable with respect to the duration, geographical area and proscription. In the event of actual or threatened breach of the provisions of the covenants herein, the Company shall have the right to obtain injunctive relief and/or specific performance and to seek any other remedy available to it under the law.</li><li>The Employer reserves its right to assign all rights hereunder to any company or any entity directly or indirectly controlled by the Employer or any successor in interest of its business. The Agreement shall be binding on legal heirs, representatives and administrators of the Employee and shall inure to the benefit of any successors in interest of the Employer's business and assigns of the Employer including any customer or other person or entity to whom the Employer owes an obligation of maintaining confidentiality of such other person's information, knowledge or data.</li><li>It is reiterated that the covenants and agreements contained in this document shall survive the termination of the contract of employment for a period of 5 years.</li><li>If any portion of the covenant(s) herein become/s or is/are found to be illegal or unenforceable for any reason, such clause or provision must first be modified to the extent necessary to make the employment agreement legal and enforceable and then if necessary, later, severed from the employment agreement to allow the remainder of the contract of employment to remain in full force and effect.</li><li>This Agreement supersedes all previous Agreements, written or oral, relating to the subject matter herein and may be modified only by a written agreement duly executed by both the parties.</li><li>It is further understood and agreed that no failure or delay by the Employer in exercising any right and power under this Agreement shall operate as a waiver thereof, nor shall any single or partial exercise thereof preclude any other or further exercise of any right, power or privilege hereunder.</li><li>You shall not carry out any internal/external activity/support anyone against Dr. Reddy’s.</li><li>This Agreement shall be governed and construed in accordance with the laws of India applicable to contracts.</li><li>It is specifically agreed that the courts situate in Hyderabad alone shall have jurisdiction on in the subject matter of this Agreement to the exclusion of any other court.</li></ol><p><img src="data:image/png;base64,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"/></p><p>SIGNED AND DELIVERED IN THE PRESENCE OF THE TWO WITNESSES ON THIS THE <strong>9<sup>th</sup></strong> DAY OF <strong>February</strong>, 2025 AT HYDERABAD</p><h1 id="section-3">EMPLOYEE</h1><p>Name:  KOTLURI VASANTH KUMAR	</p><p>Signature:  Kotluri Vasanth Kumar	</p><p>For and on behalf of <strong>EMPLOYER</strong></p><p>Name:  	</p><p>Signature:  	</p><h1 id="section-4">WITNESSES: 01.</h1><p><strong>02.</strong></p>
+                    </div>
+                </body>
+                </html>
+                
